@@ -1,5 +1,5 @@
 "use client";
-// Owned by helius-privacy-agent. Home-page § 03 night band: what stays sealed, what stays public, and how the
+// Owned by helius-privacy-agent. Home-page § 04 night band: what stays sealed, what stays public, and how the
 // Helius Solana Privacy Ring closes the last leak (the escrow deposit).
 import { FadeIn } from "@/components/motion/FadeIn";
 import { usePrivacyRing } from "@/lib/privacy/usePrivacyRing";
@@ -31,7 +31,7 @@ export function PrivacyRingSection() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-night-rule pb-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-night-muted">
           <span className="flex items-center gap-2.5">
-            <RingMark size={16} active className="text-signal-tint" /> § 03 · Privacy ring
+            <RingMark size={16} active className="text-signal-tint" /> § 04 · Privacy ring
           </span>
           <span>
             Default Ring · beta · <span className={ring.privateEnabled ? "text-signal-tint" : undefined}>{mode}</span>
