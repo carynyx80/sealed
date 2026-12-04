@@ -11,8 +11,18 @@ import { IS_MAINNET, NETWORK_LABEL } from "@/lib/config";
 import { useDataSource } from "@/lib/live";
 import { SPRING } from "../motion/spring";
 import { MenuIcon, XIcon } from "../ui/Icons";
+import { SOCIAL } from "@/lib/site";
 import { Wordmark } from "./Wordmark";
 import { ServiceStatus } from "./ServiceStatus";
+
+/** The X logo, filled with currentColor. */
+function XLogo({ size = 16 }: { size?: number }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" aria-hidden="true">
+      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+    </svg>
+  );
+}
 
 export const NAV_LINKS = [
   { href: "/", label: "Lobby", n: "01" },
@@ -120,6 +130,16 @@ export function NavBar() {
         </div>
         <div className="flex shrink-0 items-center gap-2">
           <span className="hidden xl:inline-flex xl:empty:hidden"><SessionPill /></span>
+          <a
+            href={SOCIAL.xUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Sealed on X (${SOCIAL.xHandle})`}
+            title={`Follow ${SOCIAL.xHandle} on X`}
+            className="hidden h-11 w-11 items-center justify-center rounded-full border border-rule bg-sheet text-ink transition-colors hover:border-ink hover:bg-ink hover:text-paper min-[360px]:flex"
+          >
+            <XLogo size={16} />
+          </a>
           <ConnectButton />
           <button
             ref={toggleRef}
@@ -167,6 +187,15 @@ export function NavBar() {
                 ))}
               </ul>
               <div className="mt-6 empty:hidden"><SessionPill menuAlign="left" onNavigate={() => close(false)} /></div>
+              <a
+                href={SOCIAL.xUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 flex min-h-[52px] items-center justify-center gap-2.5 rounded-full border border-ink text-base font-semibold text-ink"
+              >
+                <XLogo size={17} />
+                <span>Follow <span className="num">{SOCIAL.xHandle}</span></span>
+              </a>
               <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
                 <NetworkBadge />
                 <span className="fine">Sealed-block launchpad · Solana</span>
