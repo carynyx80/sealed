@@ -6,11 +6,11 @@ export const OG_SIZE = { width: 1200, height: 630 };
 
 function SealRing({ px }: { px: number }) {
   return (
-    <svg width={px} height={px} viewBox="0 0 32 32" fill="none">
-      <circle cx="16" cy="16" r="15" stroke={BRAND.ink} strokeWidth="0.6" />
-      <circle cx="16" cy="16" r="10.5" stroke={BRAND.ultramarine} strokeWidth="0.6" strokeDasharray="1.2 1.2" />
-      <circle cx="16" cy="16" r="5" fill={BRAND.ink} />
-      <path d="M1 16h9M22 16h9" stroke={BRAND.ink} strokeWidth="0.6" />
+    <svg width={px} height={px} viewBox="0 0 64 64" fill="none">
+      <circle cx="32" cy="32" r="22" stroke={BRAND.ink} strokeWidth="3.5" />
+      <circle cx="32" cy="32" r="14.5" stroke={BRAND.ink} strokeWidth="3.5" strokeDasharray="2.1865 2.3688" strokeDashoffset="-1.1844" />
+      <circle cx="32" cy="32" r="6.5" fill={BRAND.ultramarine} />
+      <path d="M0 32H13.75M50.25 32H64" stroke={BRAND.ink} strokeWidth="3.5" />
     </svg>
   );
 }
