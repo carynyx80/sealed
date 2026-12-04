@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     locale: SOCIAL.locale,
     images: [{ url: SOCIAL.ogImage, width: 1200, height: 630, alt: SOCIAL.ogImageAlt }],
   },
-  twitter: { card: SOCIAL.twitterCard, title: SITE_TITLE, description: SITE_DESCRIPTION, images: [SOCIAL.ogImage] },
+  twitter: { card: SOCIAL.twitterCard, site: SOCIAL.xHandle, creator: SOCIAL.xHandle, title: SITE_TITLE, description: SITE_DESCRIPTION, images: [SOCIAL.ogImage] },
   icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }], shortcut: "/icon.svg", apple: "/icon.svg" },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
 };

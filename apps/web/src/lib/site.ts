@@ -16,6 +16,8 @@ export const SOCIAL = {
   ogImageAlt: SITE_TITLE,
   twitterCard: "summary_large_image" as const,
   locale: "en_US",
+  xHandle: "@sealedsolxyz",
+  xUrl: "https://x.com/sealedsolxyz",
 };
 
 /** Static, indexable routes (token pages are dynamic and excluded). */

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: SOCIAL.locale,
     images: [{ url: SOCIAL.ogImage, width: 1200, height: 630, alt: SOCIAL.ogImageAlt }],
   },
-  twitter: { card: SOCIAL.twitterCard, title: `${TITLE} · ${SITE_NAME}`, description: DESCRIPTION, images: [SOCIAL.ogImage] },
+  twitter: { card: SOCIAL.twitterCard, site: SOCIAL.xHandle, creator: SOCIAL.xHandle, title: `${TITLE} · ${SITE_NAME}`, description: DESCRIPTION, images: [SOCIAL.ogImage] },
 };
 
 export default function HowItWorksPage() {

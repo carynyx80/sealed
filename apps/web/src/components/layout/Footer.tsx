@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { IS_MAINNET } from "@/lib/config";
+import { SOCIAL } from "@/lib/site";
 import { Wordmark } from "./Wordmark";
 
 const NOTES = [
@@ -20,6 +21,18 @@ export function Footer() {
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-ink-slate">
               A sealed-block launchpad for Solana. Price discovery in private, buybacks <span className="accent">from minute one</span>, and a flywheel holders keep.
             </p>
+            <a
+              href={SOCIAL.xUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex min-h-[44px] items-center gap-2.5 rounded-full border border-ink px-4 text-sm font-semibold text-ink transition-colors hover:bg-ink hover:text-paper"
+              aria-label="Follow Sealed on X"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+              <span>Follow <span className="num">{SOCIAL.xHandle}</span></span>
+            </a>
           </div>
           <nav className="grid grid-cols-2 gap-6 sm:gap-8 md:col-span-3 md:grid-cols-1" aria-label="Footer">
             <div>
@@ -31,6 +44,7 @@ export function Footer() {
                 <li><Link className="text-ink-slate hover:text-ink" href="/revenue">Revenue &amp; Burn</Link></li>
                 <li><Link className="text-ink-slate hover:text-ink" href="/docs">Docs</Link></li>
                 <li><Link className="text-ink-slate hover:text-ink" href="/account">Account</Link></li>
+                <li><a className="text-ink-slate hover:text-ink" href={SOCIAL.xUrl} target="_blank" rel="noopener noreferrer">X · {SOCIAL.xHandle}</a></li>
               </ul>
             </div>
             <div>
